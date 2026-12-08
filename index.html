@@ -1,324 +1,473 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nayon Dhali | Professional CV</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nayon Dhali - CV</title>
+  <style>
+    :root {
+      --navy: #163a63;
+      --navy-dark: #102b4a;
+      --accent: #1d4ed8;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #d1d5db;
+      --bg-page: #eef2f6;
+      --bg-sheet: #ffffff;
+      --bg-subtle: #f8fafc;
+    }
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: #f4f7fb;
-  color: #172033;
-  line-height: 1.6;
-}
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text);
+      line-height: 1.45;
+      font-size: 13.5px;
+      padding: 24px 12px;
+    }
 
-.container {
-  max-width: 1050px;
-  margin: 45px auto;
-  padding: 20px;
-}
+    .cv-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--bg-sheet);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+      border-top: 8px solid var(--navy);
+      padding: 32px 38px;
+    }
 
-.hero {
-  background: linear-gradient(135deg, #101d35, #243d68);
-  color: white;
-  border-radius: 20px;
-  padding: 45px;
-  display: flex;
-  align-items: center;
-  gap: 35px;
-  box-shadow: 0 15px 40px rgba(20,40,80,.15);
-}
+    /* Header / Top Profile Layout */
+    .cv-header {
+      display: grid;
+      grid-template-columns: 155px 1fr;
+      gap: 24px;
+      align-items: center;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--navy);
+      margin-bottom: 18px;
+    }
 
-.profile-img {
-  width: 175px;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 16px;
-  border: 4px solid #8bbcff;
-}
+    .photo-frame {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background-color: var(--navy);
+      border: 4px solid #ffffff;
+      outline: 3px solid var(--navy);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
 
-.hero h1 {
-  font-size: 36px;
-  margin-bottom: 8px;
-}
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
 
-.hero p {
-  color: #cbd9ef;
-  margin-bottom: 12px;
-}
+    .photo-fallback {
+      color: #ffffff;
+      font-size: 11px;
+      text-align: center;
+      padding: 8px;
+      font-weight: 600;
+    }
 
-.tag {
-  display: inline-block;
-  background: #304d78;
-  color: #b9d9ff;
-  padding: 6px 12px;
-  border-radius: 20px;
-  font-size: 13px;
-  margin: 4px;
-}
+    .name-title h1 {
+      font-size: 26px;
+      letter-spacing: 0.6px;
+      color: var(--navy);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
 
-.buttons {
-  margin-top: 22px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
+    .headline {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--navy-dark);
+      margin-bottom: 10px;
+    }
 
-.btn {
-  text-decoration: none;
-  padding: 12px 20px;
-  border-radius: 9px;
-  font-weight: 600;
-  transition: .2s;
-}
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 16px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
 
-.primary {
-  background: #3b82f6;
-  color: white;
-}
+    .contact-item strong {
+      color: var(--text);
+      font-weight: 600;
+    }
 
-.secondary {
-  border: 1px solid #8bbcff;
-  color: white;
-}
+    .contact-item a {
+      color: var(--accent);
+      text-decoration: none;
+    }
 
-.btn:hover {
-  transform: translateY(-3px);
-  opacity: .9;
-}
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
 
-.section {
-  background: white;
-  padding: 30px;
-  margin-top: 25px;
-  border-radius: 15px;
-  box-shadow: 0 5px 20px rgba(30,50,90,.05);
-}
+    .contact-full {
+      grid-column: 1 / -1;
+    }
 
-.section h2 {
-  font-size: 23px;
-  margin-bottom: 18px;
-  border-bottom: 2px solid #e8eef7;
-  padding-bottom: 12px;
-}
+    /* Section Headings */
+    section {
+      margin-bottom: 18px;
+    }
 
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--navy);
+      border-bottom: 1.5px solid var(--navy);
+      padding-bottom: 3px;
+      margin-bottom: 10px;
+    }
 
-.skill {
-  background: #edf4ff;
-  color: #244b83;
-  padding: 8px 14px;
-  border-radius: 8px;
-  font-size: 14px;
-}
+    /* Two-column top sections (Languages + Education / Skills) */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1.65fr;
+      gap: 22px;
+      margin-bottom: 18px;
+    }
 
-.doc {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  padding: 18px;
-  margin-top: 12px;
-  background: #f7f9fc;
-  border: 1px solid #e4eaf3;
-  border-radius: 10px;
-}
+    .two-col section {
+      margin-bottom: 0;
+    }
 
-.doc a {
-  color: #2563eb;
-  font-weight: 600;
-  text-decoration: none;
-}
+    ul.clean-list {
+      list-style: disc;
+      padding-left: 18px;
+    }
 
-.links a {
-  display: inline-block;
-  text-decoration: none;
-  color: #2563eb;
-  margin: 10px 15px 0 0;
-  font-weight: 600;
-}
+    ul.clean-list li {
+      margin-bottom: 4px;
+    }
 
-footer {
-  text-align: center;
-  padding: 30px;
-  color: #788397;
-}
+    .entry {
+      margin-bottom: 10px;
+    }
 
-@media(max-width:650px) {
-  .hero {
-    flex-direction: column;
-    text-align: center;
-    padding: 28px;
-  }
+    .entry:last-child {
+      margin-bottom: 0;
+    }
 
-  .hero h1 {
-    font-size: 28px;
-  }
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
 
-  .buttons {
-    justify-content: center;
-  }
+    .entry-title {
+      font-weight: 700;
+      color: var(--text);
+    }
 
-  .container {
-    margin: 15px auto;
-  }
-}
-</style>
+    .entry-meta {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .entry-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .tech-line {
+      font-size: 12.5px;
+      color: var(--navy-dark);
+      font-weight: 600;
+      margin: 2px 0 4px;
+    }
+
+    .project-card {
+      padding: 8px 10px;
+      background: var(--bg-subtle);
+      border-left: 3px solid var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .project-card:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Print / Save as PDF support */
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 12.5px;
+      }
+
+      .cv-container {
+        box-shadow: none;
+        max-width: 100%;
+        padding: 16px 24px;
+        border-top-width: 5px;
+      }
+
+      .project-card,
+      .entry,
+      .cv-header {
+        break-inside: avoid;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .cv-header,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cv-container {
+        padding: 20px 16px;
+      }
+    }
+  </style>
 </head>
-
 <body>
-
-<div class="container">
-
-  <header class="hero">
-
-    <img src="Professional Photo profile.jpg"
-         alt="Nayon Dhali"
-         class="profile-img">
-
-    <div>
-      <h1>Nayon Dhali</h1>
-
-      <p>Computer Science & Engineering Undergraduate</p>
-
-      <p>Software Development | AI & Machine Learning</p>
-
-      <span class="tag">CSE Student</span>
-      <span class="tag">Software Developer</span>
-      <span class="tag">AI/ML Enthusiast</span>
-
-      <div class="buttons">
-        <a href="Nayon_Dhali_CV.pdf"
-           class="btn primary"
-           target="_blank">
-           View My CV
-        </a>
-
-        <a href="Nayon_Dhali_CV.pdf"
-           class="btn secondary"
-           download>
-           Download PDF
-        </a>
-      </div>
-    </div>
-
-  </header>
-
-  <section class="section">
-    <h2>Professional Profile</h2>
-
-    <p>
-      I am a Computer Science and Engineering undergraduate
-      at Green University of Bangladesh, passionate about
-      programming, software development, Artificial
-      Intelligence, Machine Learning, and Data Science.
-    </p>
-
-    <p style="margin-top:15px">
-      I enjoy solving problems, learning new technologies,
-      and building practical software projects.
-      My long-term goal is to contribute to innovative
-      technology solutions and advanced software engineering.
-    </p>
-  </section>
-
-  <section class="section">
-    <h2>Education</h2>
-
-    <h3>B.Sc. in Computer Science & Engineering</h3>
-
-    <p>Green University of Bangladesh</p>
-
-    <p>2024 – Present</p>
-  </section>
-
-  <section class="section">
-    <h2>Technical Skills & Interests</h2>
-
-    <div class="skills">
-      <span class="skill">Python</span>
-      <span class="skill">C</span>
-      <span class="skill">Java</span>
-      <span class="skill">HTML5</span>
-      <span class="skill">CSS3</span>
-      <span class="skill">JavaScript</span>
-      <span class="skill">PHP</span>
-      <span class="skill">MySQL</span>
-      <span class="skill">Git & GitHub</span>
-      <span class="skill">AI & Machine Learning</span>
-      <span class="skill">Data Science</span>
-      <span class="skill">Data Structures & Algorithms</span>
-    </div>
-  </section>
-
-  <section class="section">
-    <h2>Featured Project</h2>
-
-    <h3>Location-Aware Rental Accommodation
-        Recommendation System</h3>
-
-    <p>
-      A location-based rental accommodation platform
-      designed to help users discover suitable flats,
-      rooms, and shared seats based on location,
-      budget, facilities, and accessibility.
-    </p>
-  </section>
-
-  <section class="section">
-    <h2>My Professional Documents</h2>
-
-    <div class="doc">
-      <div>
-        <strong>Curriculum Vitae</strong>
-        <p>Professional CV | PDF</p>
+  <main class="cv-container">
+    <!-- HEADER -->
+    <header class="cv-header">
+      <div class="photo-frame" id="photoFrame">
+        <img id="cvPhoto" src="photo.jpg" alt="Nayon Dhali" />
       </div>
 
-      <a href="Nayon_Dhali_CV.pdf"
-         target="_blank">
-         View / Download
-      </a>
+      <div class="name-title">
+        <h1>NAYON DHALI</h1>
+        <p class="headline">Emerging Software Engineer | Full-Stack Development Enthusiast | Algorithmic Problem Solver</p>
+        <div class="contact-grid">
+          <div class="contact-item"><strong>Phone:</strong> +880 1317-889657</div>
+          <div class="contact-item"><strong>Email:</strong> <a href="mailto:nayondhalind@gmail.com">nayondhalind@gmail.com</a></div>
+          <div class="contact-item"><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/nd-nayon-dhali" target="_blank" rel="noopener">linkedin.com/in/nd-nayon-dhali</a></div>
+          <div class="contact-item"><strong>GitHub:</strong> <a href="https://github.com/nayondhali" target="_blank" rel="noopener">github.com/nayondhali</a></div>
+          <div class="contact-item contact-full"><strong>Location:</strong> Rupganj, Narayanganj, Dhaka, Bangladesh</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- LANGUAGES & EDUCATION -->
+    <div class="two-col">
+      <section>
+        <h2 class="section-title">LANGUAGES</h2>
+        <ul class="clean-list">
+          <li><strong>Bangla:</strong> Native / Bilingual Proficiency</li>
+          <li><strong>English:</strong> Academic & Professional Proficiency</li>
+          <li><strong>Hindi:</strong> Conversational / Working Proficiency.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="section-title">EDUCATION</h2>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">B.Sc. in Computer Science & Engineering</span>
+            <span class="entry-meta">Dec 2024 - Present (Expected: 2028)</span>
+          </div>
+          <div class="entry-sub">Green University of Bangladesh • Purbachal American City, Rupganj, Dhaka</div>
+          <ul class="clean-list">
+            <li><strong>Focus Areas:</strong> Data Structures, Algorithms, OOP, Database Systems, Full-Stack Developer, AI & Data Science.</li>
+            <li><strong>Eligibility Note:</strong> Full-time undergraduate with 2+ academic semester remaining after May 2028.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Higher Secondary Certificate (HSC)</span>
+            <span class="entry-meta">GPA: 4.00/5.00</span>
+          </div>
+          <div class="entry-sub">Gaokhali School and College (Science)</div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Secondary School Certificate (SSC)</span>
+            <span class="entry-meta">GPA: 4.00/5.00</span>
+          </div>
+          <div class="entry-sub">Gilatola Secondary School (Science)</div>
+        </div>
+      </section>
     </div>
 
-    <!-- Add more documents here when needed -->
+    <!-- TECHNICAL SKILLS -->
+    <section>
+      <h2 class="section-title">TECHNICAL SKILLS</h2>
+      <ul class="clean-list">
+        <li><strong>Languages:</strong> C, C++, Java, Python, SQL, JavaScript</li>
+        <li><strong>Web & Backend:</strong> HTML, CSS, JavaScript, Python (Flask), REST APIs</li>
+        <li><strong>Database:</strong> MySQL, Relational Schema Design, Query Optimization</li>
+        <li><strong>CS Fundamentals:</strong> Data Structures, Algorithms, OOP, Digital Logic, Geospatial/MCDM</li>
+        <li><strong>Tools & Platforms:</strong> Git, GitHub, VS Code, NetBeans, MySQL Workbench, MS Office</li>
+      </ul>
+    </section>
 
-  </section>
+    <!-- KEY ACADEMIC & SOFTWARE ENGINEERING PROJECTS -->
+    <section>
+      <h2 class="section-title">KEY ACADEMIC & SOFTWARE ENGINEERING PROJECTS</h2>
 
-  <section class="section">
-    <h2>Connect With Me</h2>
+      <div class="project-card">
+        <div class="entry-header">
+          <span class="entry-title">Location-Aware Rental Accommodation & Recommendation System</span>
+          <span class="entry-meta">Jan 2026 - Present</span>
+        </div>
+        <div class="tech-line">Technologies: Geospatial Analysis, Google Maps Integration, Multi-Criteria Decision Making (MCDM), Web Stack</div>
+        <ul class="clean-list">
+          <li><strong>Problem & Solution:</strong> Architecting an intelligent housing discovery platform enabling students and residents to find verified flats, rooms, and shared seats using spatial proximity and affordability filters.</li>
+          <li><strong>Decision Engine:</strong> Implementing Multi-Criteria Decision Making (MCDM) algorithms to rank accommodations objectively across commute distance, rent budget, essential amenities, and tenant ratings.</li>
+          <li><strong>Real-World Impact:</strong> Designed to solve urban student housing challenges around university campuses through transparent, data-backed property comparisons.</li>
+        </ul>
+      </div>
 
-    <div class="links">
-      <a href="https://github.com/nayondhali"
-         target="_blank">GitHub ↗</a>
+      <div class="project-card">
+        <div class="entry-header">
+          <span class="entry-title">Huffman Secure File Compression & Decompression System (Mini ZIP)</span>
+          <span class="entry-meta">Sep 2025 – Nov 2025</span>
+        </div>
+        <div class="tech-line">Technologies: C, Huffman Coding, Greedy Algorithms, Binary Trees, Priority Queues, Bitwise File I/O</div>
+        <ul class="clean-list">
+          <li><strong>Core Compression Engine:</strong> Engineered a lossless file compression and extraction utility in C utilizing frequency-based Huffman trees and min-heap priority queues for bit-level encoding.</li>
+          <li><strong>Data Security:</strong> Built password-protected archive packaging and verification workflows to prevent unauthorized extraction while guaranteeing 100% lossless file reconstruction.</li>
+        </ul>
+      </div>
 
-      <a href="https://linkedin.com/in/nd-nayon-dhali"
-         target="_blank">LinkedIn ↗</a>
+      <div class="project-card">
+        <div class="entry-header">
+          <span class="entry-title">Mouse vs. Cat Runner 2D Dynamic Arcade Game</span>
+          <span class="entry-meta">Dec 2025 - Jan 2026</span>
+        </div>
+        <div class="tech-line">Technologies: Java, Java Swing, AWT, Object-Oriented Programming (OOP) | <a href="https://github.com/nayondhali/Mouse-vs-Cat-Runner_Game" target="_blank" rel="noopener">github.com/nayondhali/Mouse-vs-Cat-Runner_Game</a></div>
+        <ul class="clean-list">
+          <li><strong>Interactive Physics & Gameplay:</strong> Developed an event-driven 2D endless runner featuring custom gravity, velocity-based jump physics, responsive keyboard controls, and real-time score tracking.</li>
+          <li><strong>Adaptive Challenge:</strong> Programmed dynamic difficulty scaling via progressive obstacle spawn rates and velocity curves alongside bounding-box collision detection and smooth 60 FPS timer rendering.</li>
+        </ul>
+      </div>
 
-      <a href="mailto:nayondhalind@gmail.com">
-         Email ↗
-      </a>
-    </div>
-  </section>
+      <div class="project-card">
+        <div class="entry-header">
+          <span class="entry-title">24-Hour Digital Clock Using Sequential Logic & Decoders</span>
+          <span class="entry-meta">Jul 2025 - Aug 2025</span>
+        </div>
+        <div class="tech-line">Technologies: Digital Logic Design, Synchronous/Asynchronous Counters, BCD-to-7-Segment Decoders</div>
+        <ul class="clean-list">
+          <li><strong>Hardware Logic Architecture:</strong> Designed and simulated a 24-hour digital timekeeping circuit integrating cascaded mod-10 and mod-6 counters with automatic midnight rollover logic and synchronized 7-segment display drivers.</li>
+        </ul>
+      </div>
+    </section>
 
-  <footer>
-    © 2026 Nayon Dhali | Professional Portfolio
-    <br>
-    Building Skills. Solving Problems. Creating the Future.
-  </footer>
+    <!-- LEADERSHIP, COMMUNITY SERVICE & EXTRACURRICULAR INVOLVEMENT -->
+    <section>
+      <h2 class="section-title">LEADERSHIP, COMMUNITY SERVICE & EXTRACURRICULAR INVOLVEMENT</h2>
 
-</div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Community Welfare & Blood Donation Campaign Volunteer</span>
+        </div>
+        <div class="entry-sub">Student-Led Social Initiatives & Campus Clubs • Gaokhali School & College & Green University of Bangladesh</div>
+        <ul class="clean-list">
+          <li><strong>Public Health & Blood Drives:</strong> Actively mobilized student donors and coordinated logistics for voluntary blood donation drives, connecting emergency patients with verified student blood donors.</li>
+          <li><strong>Community Outreach & Teamwork:</strong> Collaborated with student clubs to organize campus welfare activities, awareness campaigns, and peer-support programs, fostering civic responsibility and cross-group teamwork.</li>
+          <li><strong>Global UGRAD Service Readiness:</strong> Committed to contributing 20+ hours of hands-on community service in the U.S. host community and sharing Bangladeshi culture as a youth ambassador.</li>
+        </ul>
+      </div>
 
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Student Affairs Coordinator & Peer Academic Collaborator</span>
+        </div>
+        <div class="entry-sub">Department of CSE, Green University of Bangladesh & College Student Affairs</div>
+        <ul class="clean-list">
+          <li><strong>Event & Team Coordination:</strong> Assisted in organizing student-led technical workshops, study groups, and peer programming sessions to help incoming students strengthen problem-solving and coding fundamentals.</li>
+          <li><strong>Communication & Adaptability:</strong> Represented student feedback in academic forums and coordinated multi-member project teams under strict deadlines.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & HANDS-ON TECHNICAL TRAINING -->
+    <section>
+      <h2 class="section-title">CERTIFICATIONS & HANDS-ON TECHNICAL TRAINING</h2>
+
+      <div class="entry">
+        <div class="entry-title">Arduino Hands-On Embedded Systems Workshop</div>
+        <div class="entry-sub">Green University of Bangladesh (University Club)</div>
+        <ul class="clean-list">
+          <li>Built sensor-interfaced microcontroller prototypes using Arduino C/C++, bridging hardware circuit design with real-time software control.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-title">Algorithmic Problem Solving & Competitive Coding</div>
+        <div class="entry-sub">Self-Paced & University Lab Practice (C, C++, Java)</div>
+        <ul class="clean-list">
+          <li>Solved structured algorithmic challenges covering greedy methods, trees, sorting, recursion, and time/space complexity optimization.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-title">Full-Stack Web & Database Engineering</div>
+        <div class="entry-sub">Academic & Independent Development Projects</div>
+        <ul class="clean-list">
+          <li>Designed relational MySQL schemas and responsive web interfaces integrating front-end interactivity with structured backend data workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CORE COMPETENCIES & EXCHANGE PROGRAM ALIGNMENT -->
+    <section>
+      <h2 class="section-title">CORE COMPETENCIES & EXCHANGE PROGRAM ALIGNMENT</h2>
+      <ul class="clean-list">
+        <li><strong>Cross-Cultural Ambassador & Academic Readiness:</strong> Strong foundation in STEM/Computer Science paired with effective English communication, active listening.</li>
+        <li><strong>Software Engineering & Internship Readiness:</strong> Hands-on experience taking software projects from problem definition and algorithm design to clean implementation, debugging, and version control on GitHub.</li>
+        <li><strong>Ethical & Collaborative Mindset:</strong> Demonstrated integrity, punctuality, and collaborative spirit across academic teams, blood donation drives, and community initiatives.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    // Automatically try common image extensions for a file named "photo" in the same folder
+    (function () {
+      const img = document.getElementById("cvPhoto");
+      const frame = document.getElementById("photoFrame");
+      const candidates = ["photo.jpg", "photo.jpeg", "photo.png", "photo.webp", "photo"];
+      let idx = 0;
+
+      img.addEventListener("error", function () {
+        idx += 1;
+        if (idx < candidates.length) {
+          img.src = candidates[idx];
+        } else {
+          frame.innerHTML = '<div class="photo-fallback">Place "photo.jpg" or "photo.png" beside my_cv.html</div>';
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
