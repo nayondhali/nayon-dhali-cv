@@ -124,8 +124,7 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 
 ---
 
-## Core Competencies & Exchange Program Alignment
-
+## Core Competencies and interested field
 * **Cross-Cultural Ambassador & Academic Readiness:** Strong foundation in STEM/Computer Science paired with effective English communication and active listening.
 * **Software Engineering & Internship Readiness:** Hands-on experience taking software projects from problem definition and algorithm design to clean implementation, debugging, and version control on GitHub.
 * **Ethical & Collaborative Mindset:** Demonstrated integrity, punctuality, and collaborative spirit across academic teams, blood donation drives, and community initiatives.
