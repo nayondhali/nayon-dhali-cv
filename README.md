@@ -33,7 +33,7 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 
 ## Education
 
-* **B.Sc. in Computer Science & Engineering (CSE)** — *Dec 2024 – Present (Expected: 2028).
+* **B.Sc. in Computer Science & Engineering (CSE)** — Dec 2024 – Present (Expected: 2028).
   **Green University of Bangladesh** • Purbachal American City, Rupganj, Dhaka.
   * **Focus Areas:** Data Structures, Algorithms, OOP, Database Systems, Full-Stack Developer, AI & Data Science.
   * **Eligibility Note:** Full-time undergraduate with 2+ academic semester remaining after May 2028.
@@ -62,7 +62,7 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 * **Database:** MySQL, Relational Schema Design, Query Optimization.
 * **CS Fundamentals:** Data Structures, Algorithms, OOP, Digital Logic, Geospatial/MCDM.
 * **Tools & Platforms:** Git, GitHub, VS Code, NetBeans, MySQL Workbench, MS Office.
-* **Areas of Interest:** Artificial Intelligence & Machine Learning, Data Science & Data Analytics, Software Development & Engineering, Data Structures & Algorithms, Game Development, Research & Large-Scale Project Development
+* **Areas of Interest:** Artificial Intelligence & Machine Learning, Data Science & Data Analytics, Software Development & Engineering, Data Structures & Algorithms, Game Development, Research & Large-Scale Project Development.
 
 ---
 
@@ -126,7 +126,7 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 
 ## Core Competencies & Exchange Program Alignment
 
-* **Cross-Cultural Ambassador & Academic Readiness:** Strong foundation in STEM/Computer Science paired with effective English communication, active listening, and enthusiasm to engage in U.S. campus life, American culture coursework, and knowledge exchange upon returning to Bangladesh.
+* **Cross-Cultural Ambassador & Academic Readiness:** Strong foundation in STEM/Computer Science paired with effective English communication, active listening.
 * **Software Engineering & Internship Readiness:** Hands-on experience taking software projects from problem definition and algorithm design to clean implementation, debugging, and version control on GitHub.
 * **Ethical & Collaborative Mindset:** Demonstrated integrity, punctuality, and collaborative spirit across academic teams, blood donation drives, and community initiatives.
 
