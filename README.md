@@ -131,12 +131,12 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 
 ---
 ## HOBBIES & INTERESTS 
-* **•Mathematical & Logical Problem-Solving. 
-* **• Coding & Debugging. 
-* **• Technology & AI Exploration. 
-* **• Creative Drawing & Design. 
-* **• Music & Cultural Appreciation. 
-* **• Continuous Learning & Personal Development. 
+*  Mathematical & Logical Problem-Solving. 
+*  Coding & Debugging. 
+*  Technology & AI Exploration. 
+*  Creative Drawing & Design. 
+*  Music & Cultural Appreciation. 
+*  Continuous Learning & Personal Development. 
 
 ---
 ## Curriculum Vitae
