@@ -69,9 +69,7 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 * **Hindi:** Conversational / Working Proficiency.
 
 ---
-<div align="center">
-  
-### Key Academic & Software Engineering Projects
+## Key Academic & Software Engineering Projects
 
 ### Location-Aware Rental Accommodation & Recommendation System
 *Jan 2026 – Present*.  
@@ -108,9 +106,7 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
   * **Communication & Adaptability:** Represented student feedback in academic forums and coordinated multi-member project teams under strict deadlines.
 
 ---
-<div align="center">
-  
-### Certifications & Hands-On Technical Training
+## Certifications & Hands-On Technical Training
 
 * **Arduino Hands-On Embedded Systems Workshop** — *Green University of Bangladesh (University Club)*  
   Built sensor-interfaced microcontroller prototypes using Arduino C/C++, bridging hardware circuit design with real-time software control.
