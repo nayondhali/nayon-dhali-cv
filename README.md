@@ -152,9 +152,9 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 </div>
 
 ---
-
 <div align="center">
-## Connect With Me
+  
+### Connect With Me
 
 * **Phone:** +880 1317-889657
 * **Email:** [nayondhalind@gmail.com](mailto:nayondhalind@gmail.com)
