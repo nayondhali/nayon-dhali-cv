@@ -153,7 +153,7 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 
 ---
 
-
+<div align="center">
 ## Connect With Me
 
 * **Phone:** +880 1317-889657
