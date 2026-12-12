@@ -130,7 +130,15 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 * **Ethical & Collaborative Mindset:** Demonstrated integrity, punctuality, and collaborative spirit across academic teams, blood donation drives, and community initiatives.
 
 ---
+## HOBBIES & INTERESTS 
+* **•Mathematical & Logical Problem-Solving. 
+* **• Coding & Debugging. 
+* **• Technology & AI Exploration. 
+* **• Creative Drawing & Design. 
+* **• Music & Cultural Appreciation. 
+* **• Continuous Learning & Personal Development. 
 
+---
 ## Curriculum Vitae
 
 <div align="center">
@@ -145,13 +153,14 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 
 ---
 
+
 ## Connect With Me
 
-* **Phone:** +880 1317-889657[cite: 1]
+* **Phone:** +880 1317-889657
 * **Email:** [nayondhalind@gmail.com](mailto:nayondhalind@gmail.com)
 * **LinkedIn:** [linkedin.com/in/nd-nayon-dhali](https://linkedin.com/in/nd-nayon-dhali)
 * **GitHub:** [github.com/nayondhali](https://github.com/nayondhali)
-* **Location:** Rupganj, Narayanganj, Dhaka, Bangladesh[cite: 1]
+* **Location:** Rupganj, Narayanganj, Dhaka, Bangladesh
 
 ---
 
