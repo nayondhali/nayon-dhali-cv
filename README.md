@@ -22,16 +22,18 @@
 </div>
 
 ---
-
-## Professional Profile
+<div align="center">
+  
+### Professional Profile
 
 I am a Computer Science and Engineering undergraduate at **Green University of Bangladesh** with a strong foundation in algorithms, object-oriented programming, relational databases, and full-stack software development.
 
 I enjoy solving algorithmic problems, architecting practical software systems, and exploring Artificial Intelligence, Data Science, and geospatial decision-making. My goal is to build impactful engineering solutions, contribute to collaborative technical teams, and grow in advanced software and AI engineering.
 
 ---
-
-## Education
+<div align="center">
+  
+### Education
 
 * **B.Sc. in Computer Science & Engineering (CSE)** — Dec 2024 – Present (Expected: 2028).
   **Green University of Bangladesh** • Purbachal American City, Rupganj, Dhaka.
@@ -43,8 +45,9 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
   **Gilatola Secondary School** (Science)
 
 ---
-
-## Technical Skills & Interests
+<div align="center">
+  
+### Technical Skills & Interests
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
@@ -65,16 +68,18 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 * **Areas of Interest:** Artificial Intelligence & Machine Learning, Data Science & Data Analytics, Software Development & Engineering, Data Structures & Algorithms, Game Development, Research & Large-Scale Project Development.
 
 ---
-
-## Languages
+<div align="center">
+  
+### Languages
 
 * **Bangla:** Native / Bilingual Proficiency.
 * **English:** Academic & Professional Proficiency.
 * **Hindi:** Conversational / Working Proficiency.
 
 ---
-
-## Key Academic & Software Engineering Projects
+<div align="center">
+  
+### Key Academic & Software Engineering Projects
 
 ### Location-Aware Rental Accommodation & Recommendation System
 *Jan 2026 – Present*.  
@@ -101,8 +106,9 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 * **Hardware Logic Architecture:** Designed and simulated a 24-hour digital timekeeping circuit integrating cascaded mod-10 and mod-6 counters with automatic midnight rollover logic and synchronized 7-segment display drivers.
 
 ---
-
-## Leadership, Community Service & Extracurricular Involvement
+<div align="center">
+  
+### Leadership, Community Service & Extracurricular Involvement
 
 * **Community Welfare & Blood Donation Campaign Volunteer** — *Student-Led Social Initiatives & Campus Clubs (Gaokhali School & College & Green University of Bangladesh)*
   * **Public Health & Blood Drives:** Actively mobilized student donors and coordinated logistics for voluntary blood donation drives, connecting emergency patients with verified student blood donors.
@@ -112,8 +118,9 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
   * **Communication & Adaptability:** Represented student feedback in academic forums and coordinated multi-member project teams under strict deadlines.
 
 ---
-
-## Certifications & Hands-On Technical Training
+<div align="center">
+  
+### Certifications & Hands-On Technical Training
 
 * **Arduino Hands-On Embedded Systems Workshop** — *Green University of Bangladesh (University Club)*  
   Built sensor-interfaced microcontroller prototypes using Arduino C/C++, bridging hardware circuit design with real-time software control.
@@ -123,14 +130,17 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
   Designed relational MySQL schemas and responsive web interfaces integrating front-end interactivity with structured backend data workflows.
 
 ---
-
-## Core Competencies and interested field
+<div align="center">
+  
+### Core Competencies and interested field
 * **Cross-Cultural Ambassador & Academic Readiness:** Strong foundation in STEM/Computer Science paired with effective English communication and active listening.
 * **Software Engineering & Internship Readiness:** Hands-on experience taking software projects from problem definition and algorithm design to clean implementation, debugging, and version control on GitHub.
 * **Ethical & Collaborative Mindset:** Demonstrated integrity, punctuality, and collaborative spirit across academic teams, blood donation drives, and community initiatives.
 
 ---
-## HOBBIES & INTERESTS 
+<div align="center">
+  
+### HOBBIES & INTERESTS 
 *  Mathematical & Logical Problem-Solving. 
 *  Coding & Debugging. 
 *  Technology & AI Exploration. 
@@ -139,7 +149,9 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 *  Continuous Learning & Personal Development. 
 
 ---
-## Curriculum Vitae
+<div align="center">
+  
+### Curriculum Vitae
 
 <div align="center">
 
