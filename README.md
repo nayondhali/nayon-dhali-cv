@@ -108,6 +108,19 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 ---
 ## Certifications & Hands-On Technical Training
 
+
+### HP LIFE – Social Media Marketing
+**HP Foundation | HP LIFE Online Course**  
+*Completed: December 13, 2026*
+- Developed knowledge of social media advertising strategies and campaign creation.
+- Learned to create effective social media marketing campaigns across digital platforms.
+- Gained practical insights into targeted social media advertising and audience engagement.
+
+* **Email:**  https://www.life-global.org/certificate/9a672292-c584-4b98-90b1-8fac233089dd
+[View Certificate](Social%20Media%20Marketing.pdf)
+
+
+
 * **Arduino Hands-On Embedded Systems Workshop** — *Green University of Bangladesh (University Club)*  
   Built sensor-interfaced microcontroller prototypes using Arduino C/C++, bridging hardware circuit design with real-time software control.
 * **Algorithmic Problem Solving & Competitive Coding** — *Self-Paced & University Lab Practice (C, C++, Java)*.
