@@ -116,7 +116,7 @@ I enjoy solving algorithmic problems, architecting practical software systems, a
 - Learned to create effective social media marketing campaigns across digital platforms.
 - Gained practical insights into targeted social media advertising and audience engagement.
 
-* **Email:**  https://www.life-global.org/certificate/9a672292-c584-4b98-90b1-8fac233089dd
+* **See Certificate:**  https://www.life-global.org/certificate/9a672292-c584-4b98-90b1-8fac233089dd
 [View Certificate](Social%20Media%20Marketing.pdf)
 
 
